@@ -1,73 +1,91 @@
-# Welcome to your Lovable project
+# AgriSudan Connect
 
-## Project info
+Perfect — that gives us a **clear MVP scope** and a **vision for growth**. 🌱
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+We now have everything we need to generate your **Lovable PRP**.
 
-## How can I edit this code?
+Here’s the summary ready for you to paste into Lovable:
 
-There are several ways of editing your application.
+---
 
-**Use Lovable**
+## **Lovable PRP – Sudan Agricultural Marketplace**
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+**Product Name (working title):**
+AgriSudan Hub
 
-Changes made via Lovable will be committed automatically to this repo.
+**One-sentence idea:**
+A professional, bilingual digital platform connecting Sudanese crop sellers with local and international buyers, offering a unified marketplace, market insights, and a credible trade ecosystem.
 
-**Use your preferred IDE**
+**User Journey / Flow:**
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+* **Seller:** Register → Create profile → List crops (quantity, description, images) → Receive inquiries/orders → Manage listings via dashboard
+* **Buyer:** Browse crops freely → Search/filter by crop type, region, quantity → Contact seller / request quote (login required for action)
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+**Target Audience:**
 
-Follow these steps:
+* Small & medium farmers
+* Large agricultural producers
+* Local traders & distributors
+* Exporters & wholesalers
+* International buyers
+* Shared pain point: Difficulty reaching international buyers, fragmented markets, lack of trust and visibility
+
+**Core Features:**
+
+* Seller profiles with verification
+* Crop listings: quantity, description, images, price (fixed/negotiable)
+* Dashboard for sellers to manage listings and inquiries
+* Advanced search & filters for buyers
+* Direct messaging / inquiry threads (private)
+* Notifications for new messages / inquiries
+* Market insights, crop info, Chamber of Commerce data pages
+* Multi-language: Arabic (default) + English
+* AI-ready architecture for future insights, trends, and recommendations
+
+**Suggested Tools / Stack:**
+
+* Lovable (frontend + PWA hosting)
+* Supabase / Firebase (auth + database)
+* Optional future AI: OpenAI / other ML services
+* Analytics: basic dashboard, expandable with AI insights
+
+**Vibe / Design Notes:**
+
+* Professional & institutional (Chamber of Commerce, credibility-first)
+* Clean, formal layout, accessible for low-tech users
+* Marketplace-style listings integrated subtly
+* Data & insights sections with structured dashboards
+
+**Future Feature Ideas:**
+
+* AI-powered price predictions and smart recommendations
+* Featured/verified seller badges
+* Ratings & reviews (buyer → seller)
+* Logistics integration (delivery tracking, shipping partners)
+* Multi-currency and international payment gateways
+* Analytics dashboards for sellers
+* Native mobile apps (iOS/Android)
+* Expanded multi-language support beyond Arabic/English
+
+This project was built with [Lovable](https://lovable.dev).
+
+**Live app**: https://sudan-grow-trade.lovable.app
+
+## Build with Lovable
+
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/2d3d174d-bf9a-4e02-a4d8-a8d907e3d948).
+
+- **Ship faster**: describe what you want to build and Lovable handles the code.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+
+## Development
+
+Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
+git clone <this-repository-url>
+cd <repository-name>
 npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
 npm run dev
 ```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
